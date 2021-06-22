@@ -1,10 +1,5 @@
 #include "header.h"
 
-/*
-Rezeq Abu Madeghem 111111111
-Omar Hmdea 222222222
-*/
-
 int main(int argc,char* argv[])
 {
 
