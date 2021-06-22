@@ -4,11 +4,6 @@
 #define MAX 10
 #define MAX_LEN 256
 
-/*
-Rezeq Abu Madeghem 111111111
-Omar Hmdea 222222222
-*/
-
 typedef struct task
 {
 
